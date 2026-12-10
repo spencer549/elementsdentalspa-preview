@@ -3420,3 +3420,11 @@ body:not(.home) .v3h3-copy .lede{font-weight:300}
 .prose table.eds-compare td:nth-child(3)::before{content:"Often chosen for: ";font-weight:600;color:var(--ink)}
 .prose table.eds-compare td:nth-child(4)::before{content:"Membership: ";font-weight:600;color:var(--ink)}
 }
+
+/* 2026-12-10: no needless two-line headings. Section and page headings use the full row;
+   only the intro paragraph keeps the reading measure. Hub banner H1s keep their cap (photo). */
+.shead{max-width:none}
+.shead p{max-width:720px}
+.shead.shead-wide p{max-width:820px}
+.shead.ctr p{margin-inline:auto}
+.phead h1{max-width:none}
