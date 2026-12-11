@@ -3123,6 +3123,8 @@ html:not(.eds-js) .bkmodal.cond-modal:target .bkscrim,html:not(.eds-js) .bkmodal
 /* a two-column bullet grid or a figure inside a two-column chapter spans both columns; left inside one column it ran 250-500px past the other */
 .a3-twocol .blist,.a3-twocol figure,.a3-twocol .svcembed{column-span:all}
 .a3-twocol .blist{margin-top:6px}
+/* a chapter that is just lead-in, list, closing line: the lead-in and the closing line span too; left alone each was a 2-3 line multicol run split mid-sentence across both columns (Dysport 2026-12-11). First/last child only, so a paragraph under an h3 stays in flow */
+.a3-twocol > p:first-child:has(+ .blist),.a3-twocol > .blist + p:last-child{column-span:all}
 
 /* 2026-10-16 (Spencer): links in the copy are bold and gold so the skimmer sees them; "call us now"
    phrases link to the contact page; text blocks sit on white panels; short h3 runs become numbered
