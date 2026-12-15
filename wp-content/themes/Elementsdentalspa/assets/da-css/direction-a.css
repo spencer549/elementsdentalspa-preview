@@ -3442,3 +3442,6 @@ body:not(.home) .v3h3-copy .lede{font-weight:300}
 /* 2026-12-15: Specials joined the top menu. Inner-page labels must never wrap, and between the 1080px menu breakpoint and 1320px the links sit 12px apart (swept 1081 to 1300 in 20px steps on / and /specials/: no wrap, no overflow) so the bar still fits (logo stays 108x42). */
 #site-nav > a,#site-nav > .navdrop > a{white-space:nowrap}
 @media(min-width:1081px) and (max-width:1320px){#site-nav{gap:12px}}
+
+/* 12-15: an image inside a 4:3 photo frame takes no text margin (.prose img gave it 30px, shifting it down and clipping the bottom) */
+.prose .ph43 img{margin:0}
