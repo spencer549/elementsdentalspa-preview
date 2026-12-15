@@ -3445,3 +3445,6 @@ body:not(.home) .v3h3-copy .lede{font-weight:300}
 
 /* 12-15: an image inside a 4:3 photo frame takes no text margin (.prose img gave it 30px, shifting it down and clipping the bottom) */
 .prose .ph43 img{margin:0}
+
+/* 12-15: two unequal cards stack full width (svc-a.php adds the class) */
+.a3-cards.a3-cards-stack{grid-template-columns:1fr}
